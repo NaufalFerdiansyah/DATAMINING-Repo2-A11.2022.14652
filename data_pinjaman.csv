@@ -1,0 +1,11 @@
+Umur,Riwayat_Kredit,Pekerjaan,Harta_Jaminan,Setuju_Pinjam
+Muda,Buruk,Tidak,Tidak,Tidak
+Muda,Buruk,Tidak,Ya,Tidak
+Muda,Baik,Ya,Tidak,Ya
+Muda,Baik,Ya,Ya,Ya
+Muda,Buruk,Tidak,Tidak,Tidak
+Tua,Buruk,Tidak,Tidak,Tidak
+Tua,Buruk,Tidak,Ya,Tidak
+Tua,Baik,Ya,Ya,Ya
+Tua,Sangat_Baik,Tidak,Banyak,Ya
+Tua,Sangat_Baik,Tidak,Sedikit,Ya
